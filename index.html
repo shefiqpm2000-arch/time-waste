@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Time Waste</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>⏳ TIME WASTE</h1>
+    <p class="subtitle">See how much time you’ve wasted… and how much is left 😈</p>
+
+    <!-- DOB -->
+    <div class="card">
+      <h2>Your Date of Birth</h2>
+      <input type="date" id="dob" />
+    </div>
+
+    <!-- Time Lived -->
+    <div class="card">
+      <h2>How long have you been alive?</h2>
+      <div class="grid" id="timeLived">
+        <p>Seconds: <span>–</span></p>
+        <p>Minutes: <span>–</span></p>
+        <p>Hours: <span>–</span></p>
+        <p>Days: <span>–</span></p>
+        <p>Weeks: <span>–</span></p>
+        <p>Months: <span>–</span></p>
+        <p>Years: <span>–</span></p>
+      </div>
+    </div>
+
+    <!-- Life Expectancy -->
+    <div class="card">
+      <h2>When will you die? 💀</h2>
+      <input type="number" id="lifeAge" placeholder="Expected age (eg: 70)" />
+    </div>
+
+    <!-- Countdown -->
+    <div class="card">
+      <h2>Your Countdown</h2>
+      <div class="grid" id="timeLeft">
+        <p>Seconds: <span>–</span></p>
+        <p>Minutes: <span>–</span></p>
+        <p>Hours: <span>–</span></p>
+        <p>Days: <span>–</span></p>
+        <p>Weeks: <span>–</span></p>
+        <p>Months: <span>–</span></p>
+        <p>Years: <span>–</span></p>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
